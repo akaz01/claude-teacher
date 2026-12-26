@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **teacher-kit은 [Teachwright](https://github.com/teachwright/teachwright)로 이어졌습니다.** 스킬 10개가 같은 이름으로 모두 들어 있습니다.
+> 새 기능과 고침은 Teachwright에 올라갑니다.
+>
+> - **옮기는 방법**: [teachwright.dev/install#teacher-kit](https://teachwright.dev/install#teacher-kit)
+> - **새 저장소**: [github.com/teachwright/teachwright](https://github.com/teachwright/teachwright)
+
 <p align="center">
   <img src="docs/images/banner.svg" alt="Claude-Teacher: 대한민국 교사들을 위해 만든 Claude 스킬 모음" width="100%">
 </p>
